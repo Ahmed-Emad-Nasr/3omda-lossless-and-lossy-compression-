@@ -1,0 +1,8 @@
+# ─── Required ─────────────────────────────────────────────────────────────────
+Pillow>=10.0.0
+
+# ─── Recommended ──────────────────────────────────────────────────────────────
+tqdm>=4.65.0               # Progress bar (optional but highly recommended)
+
+# ─── Optional ─────────────────────────────────────────────────────────────────
+pillow-avif-plugin>=1.3.0  # AVIF format support (fallback to WEBP if missing)

@@ -1,0 +1,4 @@
+pip install -r requirements.txt
+
+
+python image_compressor_improved.py
